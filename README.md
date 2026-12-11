@@ -33,7 +33,7 @@ I focus on product thinking, usability, and creating meaningful experiences acro
   <img src="./Tools.png" width="100%" alt="My Creative Toolkit"/>
 </div>
 
-<br/><br/><br/>
+<br/><br/>
 
 <div align="center">
 ## Let's create something meaningful.
@@ -44,7 +44,6 @@ I focus on product thinking, usability, and creating meaningful experiences acro
 &nbsp; · &nbsp;
 <a href="https://dribbble.com/noumanimran2019">Dribbble</a>
 
-<br/>
 
 <sub>Designed with curiosity. Built around people. ✦</sub>
 </div>
