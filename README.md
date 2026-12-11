@@ -22,7 +22,7 @@ I focus on product thinking, usability, and creating meaningful experiences acro
 
 ## What I Do
 <div align="center">
-  <img src="./what.png" width="100%" alt="What I Do - Nouman Imran"/>
+  <img src="./what.png" width="100%" alt="What I Do"/>
 </div>
 
 <br/>
