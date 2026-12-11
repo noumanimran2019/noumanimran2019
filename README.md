@@ -30,56 +30,13 @@ I focus on product thinking, usability, and creating meaningful experiences acro
 ## My Creative Toolkit
 
 <div align="center">
-
-<table>
-  <tr>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=figma" width="42"/><br/>
-      <sub>Figma</sub>
-    </td>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=framer" width="42"/><br/>
-      <sub>Framer</sub>
-    </td>
-    <td align="center" width="120">
-      <img src="https://cdn.simpleicons.org/miro/FFD02F" width="42"/><br/>
-      <sub>Miro</sub>
-    </td>
-  </tr>
-</table>
-
+  <img src="./Tools.png" width="100%" alt="My Creative Toolkit"/>
 </div>
 
-<br/>
-
-## By the Numbers
+<br/><br/><br/>
 
 <div align="center">
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <h2>4+</h2>
-      <sub>Years of Experience</sub>
-    </td>
-    <td align="center" width="33%">
-      <h2>50+</h2>
-      <sub>Freelance Projects</sub>
-    </td>
-    <td align="center" width="33%">
-      <h2>25</h2>
-      <sub>Team Members Led</sub>
-    </td>
-  </tr>
-</table>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-### Let's create something meaningful.
+## Let's create something meaningful.
 
 <a href="https://www.linkedin.com/in/noumanimran2019/">LinkedIn</a>
 &nbsp; · &nbsp;
@@ -87,8 +44,8 @@ I focus on product thinking, usability, and creating meaningful experiences acro
 &nbsp; · &nbsp;
 <a href="https://dribbble.com/noumanimran2019">Dribbble</a>
 
-<br/><br/>
+<br/>
 
 <sub>Designed with curiosity. Built around people. ✦</sub>
-
+</div>
 </div>
