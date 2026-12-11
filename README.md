@@ -1,13 +1,12 @@
+ <div align="center">
 
-<div align="center">
-
-# Nouman Imran
+<p><strong><span style="font-size: 30px;">Nouman Imran</span></strong></p>
 
 ### AI-Driven UI/UX & Product Designer
 
 Designing intuitive digital experiences, scalable SaaS platforms, and AI-powered products.
 
-[Portfolio](https://noumanimran.me/) · [LinkedIn](https://www.linkedin.com/in/noumanimran2019/) · [Behance](https://www.behance.net/noumanimran2019/) · [Dribbble](https://dribbble.com/noumanimran2019)
+[Portfolio](https://noumanimran.me/) · [LinkedIn](https://www.linkedin.com/in/noumanimran2019/) · [Behance](https://www.behance.net/noumanimran2019/) · [Dribbble](https://dribbble.com/noumanimran2019/)
 
 </div>
 
