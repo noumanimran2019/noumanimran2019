@@ -21,30 +21,9 @@ I focus on product thinking, usability, and creating meaningful experiences acro
 
 
 ## What I Do
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Product Design</strong>
-      <p>Designing intuitive digital products from concept to launch.</p>
-    </td>
-    <td width="50%" valign="top">
-      <strong>SaaS & Dashboards</strong>
-      <p>Simplifying complex workflows and data-heavy interfaces.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>AI Product Design</strong>
-      <p>Creating user-friendly experiences for AI-powered products.</p>
-    </td>
-    <td width="50%" valign="top">
-      <strong>UX & Design Systems</strong>
-      <p>Building consistent experiences through research and reusable components.</p>
-    </td>
-  </tr>
-</table>
-
+<div align="center">
+  <img src="./what.png" width="100%" alt="What I Do - Nouman Imran"/>
+</div>
 
 <br/>
 
