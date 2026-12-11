@@ -3,11 +3,7 @@
   <img src="./banner.png" width="100%" alt="Nouman Imran"/>
 </div>
 
-<div align="right">
-  <a href="https://noumanimran.me/">
-    <img src="https://img.shields.io/badge/Portfolio-Explore%20My%20Work-252525?style=flat-square&logo=googlechrome&logoColor=white" />
-  </a>
-</div>
+
 
 <br/>
 
